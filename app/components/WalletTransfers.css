@@ -1,0 +1,256 @@
+/* filepath: /Users/avneeshagarwal/dynamic/dynamic-world-guide/app/components/WalletTransfers.css */
+.world-funding {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 550px;
+  gap: 16px;
+}
+
+.wallets-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 12px;
+}
+
+.wallet-info {
+  width: 100%;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: rgba(71, 121, 254, 0.08);
+  border: 1px solid rgba(71, 121, 254, 0.15);
+  transition: all 0.2s ease;
+}
+
+.wallet-info:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.wallet-info.connected-dynamic {
+  background-color: rgba(25, 170, 141, 0.08);
+  border: 1px solid rgba(25, 170, 141, 0.15);
+}
+
+.wallet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wallet-identity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.wallet-icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.wallet-details {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding-right: 32px;
+}
+
+.wallet-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #4779fe;
+  margin-bottom: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.connected-dynamic .wallet-label {
+  color: #19aa8d;
+}
+
+.wallet-address {
+  font-size: 0.75rem;
+  color: #666;
+  background: rgba(0, 0, 0, 0.03);
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.wallet-connect-prompt {
+  padding: 16px;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.02);
+  border: 1px dashed rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.balance {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.balance-amount {
+  font-weight: 600;
+  color: #333;
+}
+
+.refresh-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 5px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+  opacity: 0.7;
+}
+
+.refresh-button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  opacity: 1;
+}
+
+.funding-form {
+  width: 100%;
+  max-width: 500px;
+  margin-top: 0.5rem;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.funding-form h4 {
+  margin: 0 0 16px 0;
+  font-size: 1.1rem;
+  color: #333;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 16px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.input-with-select {
+  display: flex;
+  width: 100%;
+}
+
+.input-with-select input {
+  flex: 3;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-right: none;
+}
+
+.input-with-select select {
+  flex: 1;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  background-color: #f5f5f5;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.transfer-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4779fe;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+}
+
+.transfer-button:hover {
+  background-color: #3c6ad4;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.transfer-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.error-message {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  background-color: rgba(255, 59, 48, 0.08);
+  border: 1px solid rgba(255, 59, 48, 0.2);
+  color: #c41e3a;
+  font-size: 0.9rem;
+}
+
+.success-message {
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  background-color: rgba(52, 199, 89, 0.08);
+  border: 1px solid rgba(52, 199, 89, 0.2);
+  color: #34c759;
+  font-size: 0.9rem;
+}
+
+.copy-button {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.copy-button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.copy-button:active {
+  background-color: rgba(0, 0, 0, 0.1);
+}
