@@ -106,7 +106,7 @@ const WalletTransfers: FC = () => {
         return;
       }
 
-      const { amount, tokenSymbol, recipientAddress, direction } = fundingForm;
+      const { amount, tokenSymbol, direction } = fundingForm;
 
       if (!amount) {
         setError("Please provide a valid amount");
@@ -260,10 +260,10 @@ const WalletTransfers: FC = () => {
             tokens: [
               {
                 symbol:
-                  tokenSymbol === TokenSymbol.WLD ? Tokens.WLD : Tokens.USDCE,
+                  tokenSymbol === TokenSymbol.WLD ? Tokens.WLD : Tokens.USDC,
                 token_amount: tokenToDecimals(
                   parseFloat(amount),
-                  tokenSymbol === TokenSymbol.WLD ? Tokens.WLD : Tokens.USDCE
+                  tokenSymbol === TokenSymbol.WLD ? Tokens.WLD : Tokens.USDC
                 ).toString(),
               },
             ],

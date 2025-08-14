@@ -9,26 +9,27 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@dynamic-labs/ethereum": "^4.19.3",
+    "@dynamic-labs/ethereum": "^4.25.10",
     "@dynamic-labs/sdk-api-core": "^0.0.678",
-    "@dynamic-labs/sdk-react-core": "^4.19.3",
-    "@dynamic-labs/utils": "^4.19.4",
-    "@dynamic-labs/wagmi-connector": "^4.19.3",
-    "@tanstack/react-query": "^5.76.0",
-    "@worldcoin/minikit-js": "^1.9.4",
-    "@worldcoin/minikit-react": "^1.9.5",
+    "@dynamic-labs/sdk-react-core": "^4.25.10",
+    "@dynamic-labs/utils": "^4.25.10",
+    "@dynamic-labs/wagmi-connector": "^4.25.10",
+    "@tanstack/react-query": "^5.85.2",
+    "@worldcoin/minikit-js": "^1.9.6",
+    "@worldcoin/minikit-react": "^1.9.7",
+    "eruda": "^3.4.3",
     "next": "15.3.2",
-    "react": "^19",
-    "react-dom": "^19",
-    "viem": "*",
-    "wagmi": "^2.15.2"
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "viem": "^2.33.3",
+    "wagmi": "^2.16.3"
   },
   "devDependencies": {
-    "@types/node": "^22",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
+    "@types/node": "^22.17.1",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "eslint": "^9.33.0",
     "eslint-config-next": "15.3.2",
-    "typescript": "^5"
+    "typescript": "^5.9.2"
   }
 }
